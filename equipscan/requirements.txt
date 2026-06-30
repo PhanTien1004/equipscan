@@ -1,0 +1,6 @@
+# Danh sách thư viện cần cài cho dự án EquipScan.
+# (SQLite có sẵn trong Python nên không cần cài.)
+
+streamlit          # giao diện
+google-genai       # gọi AI Gemini (nhận diện ảnh) — bước B3
+python-dotenv      # đọc khóa API từ file .env

@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(c:\\\\Dev\\\\LocalJobERP\\\\equipscan\\\\venv\\\\Scripts\\\\python.exe -m py_compile c:\\\\Dev\\\\LocalJobERP\\\\equipscan\\\\app.py)",
+      "PowerShell(if \\($?\\) { \"OK: app.py khong co loi cu phap.\" })",
+      "PowerShell(c:\\\\Dev\\\\LocalJobERP\\\\equipscan\\\\venv\\\\Scripts\\\\python.exe -m py_compile c:\\\\Dev\\\\LocalJobERP\\\\equipscan\\\\data\\\\db.py c:\\\\Dev\\\\LocalJobERP\\\\equipscan\\\\app.py c:\\\\Dev\\\\LocalJobERP\\\\equipscan\\\\data\\\\__init__.py)",
+      "PowerShell(c:\\\\Dev\\\\LocalJobERP\\\\equipscan\\\\venv\\\\Scripts\\\\python.exe c:\\\\Dev\\\\LocalJobERP\\\\equipscan\\\\_smoke_test.py)",
+      "PowerShell(if \\($?\\) { \"Cu phap OK.\" })",
+      "PowerShell(\"--- Chay kiem tra lop du lieu \\(smoke test\\) ---\")",
+      "PowerShell(\"Da don dep file test tam.\")",
+      "PowerShell(c:\\\\Dev\\\\LocalJobERP\\\\equipscan\\\\venv\\\\Scripts\\\\python.exe -m pip install google-genai python-dotenv)",
+      "PowerShell(c:\\\\Dev\\\\LocalJobERP\\\\equipscan\\\\venv\\\\Scripts\\\\python.exe -c \"import google.genai, dotenv; print\\('Import OK: google.genai + dotenv'\\)\")",
+      "PowerShell(if \\($?\\) { \"--- Da cai xong. Kiem tra import: ---\" })",
+      "PowerShell(c:\\\\Dev\\\\LocalJobERP\\\\equipscan\\\\venv\\\\Scripts\\\\python.exe c:\\\\Dev\\\\LocalJobERP\\\\equipscan\\\\_test_gemini.py)",
+      "PowerShell(c:\\\\Dev\\\\LocalJobERP\\\\equipscan\\\\venv\\\\Scripts\\\\python.exe -m py_compile c:\\\\Dev\\\\LocalJobERP\\\\equipscan\\\\logic\\\\ai_client.py)",
+      "PowerShell(if \\($?\\) { \"Cu phap ai_client OK.\" })",
+      "PowerShell(\"--- Smoke test nhan dien AI \\(anh nhan gia\\) ---\")"
+    ]
+  }
+}
